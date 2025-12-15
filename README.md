@@ -1,4 +1,4 @@
-# **Interfaces e integración con colecciones genéricas Desarrollo Orientado a Objetos I**
+# **Interfaces e integración con colecciones genéricas - Desarrollo Orientado a Objetos I**
 
 ### **Autora del proyecto**
 
@@ -15,12 +15,17 @@ herencia, y el operador instanceof.
 ### **Estructura general del proyecto**
 
 src
+
 |--cl.duoc.salmonttapp
+
 |----- data (Clase "GestorEntidades" gestiona las colecciones de entidad)
+
 |----- model (Claes "CentroCultivo" "Empleado" "Entidad" "EquipoTransporte" "PlantaProceso" y "Provedor"  que heredan
 de "Entidad" quien tiene implementa la interfaz "Registrable"
+
 |----- ui (Clases "Main" que inicializa la app y "Ventana Principal" que muestra y controla la informaición en una
 interfaz grafica)
+
 |---- README.md
 
 ### **Instrucciones para clonar y ejecutar el proyecto**
